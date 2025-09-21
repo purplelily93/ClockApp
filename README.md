@@ -1,6 +1,3 @@
-# ClockApp
-ChadaClock App
-
 # Chada Tech Clocks Project
 
 ## Overview
